@@ -14,7 +14,7 @@ androidxStartup = "1.2.0"
 androidxLifecycle = "2.10.0"
 # Checked against robolectric.org/compatibility_table: 4.17 supports API 23 to 37 and was built
 # with Gradle 9.6.1. API 35 needs JDK 17; API 36 and 37 need JDK 21.
-robolectric = "4.17"
+robolectric = "4.18.1"
 junit4 = "4.13.2"
 # Instrumented tests. androidx.test 1.7.0 / ext-junit 1.3.0 / runner 1.7.0 are the stable versions
 # on developer.android.com/jetpack/androidx/releases/test.
